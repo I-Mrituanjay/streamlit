@@ -1,0 +1,26 @@
+[theme]
+# Replace these hex codes with your brand colors to theme the dashboard.
+
+# Primary accent color — used for buttons, sliders, and highlights.
+# Example brand colors: Meridian teal = "#00897B", corporate blue = "#1565C0"
+primaryColor = "#00897B"
+
+# Main background color of the app.
+# White feels clean and professional for a boardroom demo.
+# backgroundColor = "#FFFFFF"
+
+# Background color of the sidebar and input widgets.
+# A very light grey creates subtle depth without being distracting.
+# secondaryBackgroundColor = "#F5F5F5"
+
+# Color used for all body text.
+# Dark charcoal (not pure black) is easier on the eyes.
+# textColor = "#212121"
+
+# Font options: "sans serif", "serif", or "monospace"
+# "sans serif" (default) is the most readable for dashboards.
+font = "sans serif"
+
+[server]
+# Keeps the browser tab from asking for permission to run scripts
+headless = true
